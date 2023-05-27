@@ -1,9 +1,10 @@
 Test:
 ```
-$ spang-bench -s *.rq
-valid   time    name
-true    677     02.1.rq
-true    679     02.2.rq
+$ spang-bench -sT *.rq
+valid   name
+true    02.1.rq
+true    02.2.rq
+true    02.3.1a.rq
 ...
 ```
 
