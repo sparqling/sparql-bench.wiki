@@ -4,7 +4,8 @@ $ spang-bench -sT *.rq
 valid   name
 true    02.1.rq
 true    02.2.rq
-true    02.3.1a.rq
+...
+false   02.4.rq
 ...
 ```
 
