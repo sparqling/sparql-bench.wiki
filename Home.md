@@ -1,3 +1,18 @@
+Issues
+* Test for `8.3.3` is not true in Jena `sparql`.
+* The query `9.4.rq` seems invalid.
+
+Test:
+```
+$ spang-bench -sT *.rq
+valid   name
+true    02.1.rq
+true    02.2.rq
+...
+false   02.4.rq
+...
+```
+
 Modifications:
 ```
 $ cat 02.6.rq
@@ -50,18 +65,3 @@ $ diff 16.1.1.rq 16.1.1b.rq
 2a3
 > # @option -f xml
 ```
-
-Test:
-```
-$ spang-bench -sT *.rq
-valid   name
-true    02.1.rq
-true    02.2.rq
-...
-false   02.4.rq
-...
-```
-
-Issues
-* Test for `8.3.3` is not true in Jena `sparql`.
-* The query `9.4.rq` seems invalid.
