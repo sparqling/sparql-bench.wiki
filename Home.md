@@ -1,6 +1,6 @@
 Modifications:
 ```
-$ diff 02.6.txt~ 02.6.txt                                                                                                                                            ] lavie 3
+$ diff 02.6.txt~ 02.6.txt
 1,4c1,6
 < @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 <       
