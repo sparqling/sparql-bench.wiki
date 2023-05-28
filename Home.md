@@ -1,5 +1,6 @@
 Modifications:
 ```
+$ cat 02.6.rq
 PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
 PREFIX org:    <http://example.com/ns#>
 
@@ -7,6 +8,7 @@ CONSTRUCT { ?x foaf:name ?name }
 WHERE  { ?x org:employeeName ?name }
 ```
 ```
+$ cat 02.6.ttl
 @prefix org:    <http://example.com/ns#> .
 
 _:a  org:employeeName   "Alice" .
