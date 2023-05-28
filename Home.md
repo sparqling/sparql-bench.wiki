@@ -17,16 +17,13 @@ _:b  org:employeeId     67890 .
 ```
 
 ```
-$ diff 02.6.txt~ 02.6.txt
-1,4c1,6
-< @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-<       
+$ diff -w 02.6.txt~ 02.6.txt
+a1
+> @prefix org:   <http://example.com/ns#> .
+3,4c4,6
 < _:x foaf:name "Alice" .
 < _:y foaf:name "Bob" .
 ---
-> @prefix org:   <http://example.com/ns#> .
-> @prefix foaf:  <http://xmlns.com/foaf/0.1/> .
-> 
 > [ foaf:name  "Bob" ] .
 > 
 > [ foaf:name  "Alice" ] .
