@@ -63,5 +63,8 @@ $ diff 16.1.1.rq 16.1.1a.rq
 > # @option -f json
 $ diff 16.1.1.rq 16.1.1b.rq
 2a3
+> # @option -f XML
+$ diff 16.3.rq 16.3a.rq
+2a3
 > # @option -f xml
 ```
