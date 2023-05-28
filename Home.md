@@ -1,6 +1,29 @@
 Modifications:
-* `02.6.txt~` is modified into `02.6.txt`
-* `02.6a.txt~` is modified into `02.6a.txt`
+```
+$ diff 02.6.txt~ 02.6.txt                                                                                                                                            ] lavie 3
+1,4c1,6
+< @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+<       
+< _:x foaf:name "Alice" .
+< _:y foaf:name "Bob" .
+---
+> @prefix org:   <http://example.com/ns#> .
+> @prefix foaf:  <http://xmlns.com/foaf/0.1/> .
+> 
+> [ foaf:name  "Bob" ] .
+> 
+> [ foaf:name  "Alice" ] .
+```
+
+```
+$ diff 02.6a.txt~ 02.6a.txt                                                                                                                                          ] lavie 3
+3,4c3,4
+<     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+<     >
+---
+>     xmlns:org="http://example.com/ns#"
+>     xmlns:foaf="http://xmlns.com/foaf/0.1/">
+```
 
 Test:
 ```
