@@ -1,5 +1,22 @@
 Modifications:
 ```
+PREFIX foaf:   <http://xmlns.com/foaf/0.1/>
+PREFIX org:    <http://example.com/ns#>
+
+CONSTRUCT { ?x foaf:name ?name }
+WHERE  { ?x org:employeeName ?name }
+```
+```
+@prefix org:    <http://example.com/ns#> .
+
+_:a  org:employeeName   "Alice" .
+_:a  org:employeeId     12345 .
+
+_:b  org:employeeName   "Bob" .
+_:b  org:employeeId     67890 .
+```
+
+```
 $ diff 02.6.txt~ 02.6.txt
 1,4c1,6
 < @prefix foaf: <http://xmlns.com/foaf/0.1/> .
