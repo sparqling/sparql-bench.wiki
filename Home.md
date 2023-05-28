@@ -41,6 +41,16 @@ $ diff 02.6a.txt~ 02.6a.txt
 >     xmlns:foaf="http://xmlns.com/foaf/0.1/">
 ```
 
+Additional queries:
+```
+$ diff 16.1.1.rq 16.1.1a.rq
+2a3
+> # @option -f json
+$ diff 16.1.1.rq 16.1.1b.rq
+2a3
+> # @option -f xml
+```
+
 Test:
 ```
 $ spang-bench -sT *.rq
