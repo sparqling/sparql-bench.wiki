@@ -16,7 +16,7 @@ $ diff 02.6.txt~ 02.6.txt
 ```
 
 ```
-$ diff 02.6a.txt~ 02.6a.txt                                                                                                                                          ] lavie 3
+$ diff 02.6a.txt~ 02.6a.txt
 3,4c3,4
 <     xmlns:foaf="http://xmlns.com/foaf/0.1/"
 <     >
